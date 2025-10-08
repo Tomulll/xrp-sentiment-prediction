@@ -1,0 +1,19 @@
+yahoo:
+  ticker: "XRP-USD"
+  interval: "1h"
+  start: "2020-01-01"
+
+reddit:
+  subreddits: ["XRP", "Ripple", "CryptoCurrency", "CryptoMarkets"]
+  hours_back: 168         # ostatnie 7 dni
+
+time:
+  tz: "UTC"
+  resample_rule: "1H"
+
+paths:
+  raw: "data/raw"
+  interim: "data/interim"
+  processed: "data/processed"
+  models: "models"         # 👈 dodaj to
+  reports: "reports"

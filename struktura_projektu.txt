@@ -1,0 +1,46 @@
+xrp-sentiment-prediction/
+├─ src/
+│  ├─ data/
+│  │  ├─ coingecko.py        # pobieranie danych cenowych
+│  │  ├─ reddit.py           # pobieranie postów z Reddit
+│  │  └─ align.py            # scalanie danych w jeden dataset
+│  ├─ features/
+│  │  ├─ technicals.py       # wskaźniki techniczne (EMA, RSI, MACD)
+│  │  └─ sentiment.py        # analiza sentymentu VADER/FinBERT
+│  ├─ labeling/
+│  │  └─ targets.py          # tworzenie targetów (y_dir, y_ret)
+│  ├─ models/
+│  │  ├─ train_cls.py        # model klasyfikacyjny
+│  │  ├─ train_reg.py        # model regresyjny
+│  │  └─ evaluate.py         # raport metryk
+│  ├─ backtest/
+│  │  └─ simple_strategy.py  # prosty backtest strategii
+│  └─ utils/
+│     └─ helpers.py          # funkcje pomocnicze (zapisy, wykresy)
+│
+├─ notebooks/
+│  ├─ 01_eda.ipynb           # eksploracja danych
+│  └─ 02_modeling.ipynb      # prototypowanie modeli
+│
+├─ reports/
+│  ├─ baselines.md           # opis baseline’ów
+│  └─ backtest.html          # raport backtestu
+│
+├─ configs/
+│  ├─ data.yaml              # konfiguracja źródeł danych
+│  ├─ features.yaml          # parametry feature engineering
+│  ├─ train_cls.yaml         # config modelu klasyfikacyjnego
+│  └─ train_reg.yaml         # config modelu regresyjnego
+│
+├─ app/
+│  └─ streamlit_app.py       # demo Streamlit
+│
+├─ data/                     # (gitignored: raw, interim, processed)
+├─ tests/                    # testy jednostkowe
+│  └─ test_placeholder.py
+│
+├─ .gitignore
+├─ .env.example              # wzór z kluczami API
+├─ requirements.txt
+├─ Makefile
+└─ README.md
