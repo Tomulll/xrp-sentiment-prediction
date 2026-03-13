@@ -15,42 +15,6 @@ The goal of this project is to predict whether the XRP price will increase or de
 The final model (XGBoost) is evaluated through a **backtesting simulation**, comparing a machine-learning-based trading strategy against a simple **Buy & Hold** approach.
 
 ---
-
-## 🧩 Project Structure
-xrp-sentiment-prediction/
-│
-├── data/
-│ ├── raw/ # Raw Yahoo Finance & Reddit data
-│ ├── processed/ # Cleaned & feature-engineered datasets
-│
-├── src/
-│ ├── data/ # Data fetching & alignment
-│ │ ├── yahoo.py
-│ │ ├── reddit.py
-│ │ └── align.py
-│ │
-│ ├── features/ # Feature engineering (technical & sentiment)
-│ │ ├── technicals.py
-│ │ └── advanced.py
-│ │
-│ ├── labeling/ # Target creation for prediction horizon
-│ │ └── targets_6h.py
-│ │
-│ ├── models/ # Model training and explainability
-│ │ ├── train_cls.py
-│ │ ├── train_xgb.py
-│ │ └── explain.py
-│ │
-│ └── evaluation/ # Performance analysis and backtesting
-│ └── backtest.py
-│
-├── reports/ # Model explainability and backtest plots
-├── models/ # Saved ML models (.pkl)
-├── .env # API keys (Reddit, Yahoo)
-└── README.md
-
----
-
 ## ⚙️ Technologies & Tools
 
 | Category | Tools / Libraries |
